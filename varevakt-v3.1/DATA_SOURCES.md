@@ -1,0 +1,22 @@
+# Sources & provenance
+All six reference records were transcribed from the public pages viewed via web search on 2026-11-27. Observation period: undated public product descriptions, not a historical or live ERP feed. Publisher: BAMA / Cevita. No full pages, photos, logos or proprietary catalog exports redistributed; only factual product name, displayed package weight (g), temperature endpoints (°C) and link. No open-data license was confirmed; do not treat this as permission to reproduce a full catalogue. Internal-use verification and rights review would be necessary for production. The public URLs may change. V370 current individual page failed to load, so the archived individual page corroborates the current category listing; freshness of storage specification is not independently established. Local IDs are not actual GTINs or SKU IDs.
+
+| ID | Classification | Exact source / fields | Observation / retrieval | Transform |
+|---|---|---|---|---|
+| A200 | observed-company public product attributes | https://www.bama.no/cevita/produkter/kuttet-frukt/ananas-200g — heading + Oppbevaring | undated / 2026-11-27 | 200 g, 0–4 °C |
+| A400 | observed-company public product attributes | https://www.bama.no/cevita/produkter/kuttet-frukt/ananas-400g — heading + Oppbevaring | undated / 2026-11-27 | 400 g, 0–4 °C |
+| M200 | observed-company public product attributes | https://www.bama.no/cevita/produkter/kuttet-frukt/melonmiks-200g — heading + Oppbevaring | undated / 2026-11-27 | 200 g, 0–4 °C |
+| M400 | observed-company public product attributes | https://www.bama.no/cevita/produkter/kuttet-frukt/melonmiks — heading + Oppbevaring | undated / 2026-11-27 | 400 g, 0–4 °C |
+| V200 | observed-company public product attributes | https://www.bama.no/cevita/produkter/kuttet-frukt/vannmelon-200g — heading + Oppbevaring | undated / 2026-11-27 | 200 g, 0–4 °C |
+| V370 | observed-company archived public product attributes | https://old.bama.no/cevita/produkter/kuttet-frukt/vannmelon-370g/ — heading + Oppbevaring | undated / 2026-11-27 | 370 g, 0–4 °C; archived |
+| CAT | observed-company | https://www.bama.no/cevita/produkter/kuttet-frukt — product list | undated / 2026-11-27 | cross-check six names and sizes |
+| GS1 | published standard | https://gs1.no/gtin_/ and https://gs1.no/kontrollsifferberegning/ ; https://ref.gs1.org/standards/genspecs/ §2.1.1.10, §7.9 | accessed 2026-11-27 | modulo-10 check, canonical padded comparison; not registry validation |
+| ROLE | employer vacancy | https://web103.reachmee.com/ext/I021/1725/job?job_id=827&lang=NO&site=6&validator=a1e5eced3b27a969315e2478d9679d62 — project 3 | 2027 internship / 2026-11-27 | problem framing |
+| FLOW | company context only | https://www.bama.no/om-bama/varestrom | undated / 2026-11-27 | context, no calculation |
+| SIM | scenario | docs/core.js fixture() | illustrative, not an observation | simulated incoming fields, record IDs, GTINs, quantities; default reference links are assumed |
+| DER | derived scenario | SIM + applicable REF | interactive | signed mass difference (incoming g - ref g) × simulated ordered packs / 1000. Absolute aggregate sums absolute row differences for active calculable rows only. Excludes held rows and unknown references. No estimate of loss, savings or actual inventory. |
+
+Snapshot: docs/data.js. Reproducibility: each row maps public title and storage instruction to explicit grams and endpoints; no interpolation, no imputation. No real GTIN ownership, internal item IDs, actual supplier/ERP data, prices, invoices, volumes, warehouse conditions or release criteria available. These are deliberately not invented as company observations. The prototype is intentionally scoped to cut fruit, not all BAMA products.
+
+## v3 redesign source recheck (27 November 2026)
+Unchanged `data.js` and `core.js` verified byte-for-byte against the original ZIP. Rechecked the actual job ad (project 3), A200, M400, V370 and V200 (publisher search extract). A400 and M200 direct current URLs returned cache misses; archived publisher pages https://old.bama.no/cevita/produkter/kuttet-frukt/ananas-400g/ and https://old.bama.no/cevita/produkter/kuttet-frukt/melonmiks-200g/ corroborated title and 0–4°C. Both fallback links now exposed in UI. Source freshness/availability of current direct URL is not guaranteed; this remains a public-data snapshot, not internal authoritative master data. No change to factual values.

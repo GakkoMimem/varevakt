@@ -1,0 +1,1 @@
+PASS: pixel-identical light and dark preferences at 1440 and 390 px, including Chromium auto-dark feature flag with dark preference and simulated competing host CSS; correction, catalogue and export navigation verified.

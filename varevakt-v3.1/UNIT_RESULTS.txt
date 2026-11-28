@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: six unique public reference IDs and observed values
+ok 1 - six unique public reference IDs and observed values
+  ---
+  duration_ms: 1.681413
+  type: 'test'
+  ...
+# Subtest: GS1 known EAN and changed checksum
+ok 2 - GS1 known EAN and changed checksum
+  ---
+  duration_ms: 1.539024
+  type: 'test'
+  ...
+# Subtest: checksum valid 14 digit equivalent
+ok 3 - checksum valid 14 digit equivalent
+  ---
+  duration_ms: 0.129601
+  type: 'test'
+  ...
+# Subtest: initial fixture counts independently specified
+ok 4 - initial fixture counts independently specified
+  ---
+  duration_ms: 0.865256
+  type: 'test'
+  ...
+# Subtest: source correction eliminates 2160 kg, does not modify input
+ok 5 - source correction eliminates 2160 kg, does not modify input
+  ---
+  duration_ms: 1.271379
+  type: 'test'
+  ...
+# Subtest: unknown ref rejected
+ok 6 - unknown ref rejected
+  ---
+  duration_ms: 0.339391
+  type: 'test'
+  ...
+# Subtest: duplicate both active then quarantine one
+ok 7 - duplicate both active then quarantine one
+  ---
+  duration_ms: 0.591738
+  type: 'test'
+  ...
+# Subtest: zero padded GTIN duplicate canonicalized
+ok 8 - zero padded GTIN duplicate canonicalized
+  ---
+  duration_ms: 0.313402
+  type: 'test'
+  ...
+# Subtest: same reference different GTIN also blocked
+ok 9 - same reference different GTIN also blocked
+  ---
+  duration_ms: 0.505656
+  type: 'test'
+  ...
+# Subtest: rank likely name variant but never auto map
+ok 10 - rank likely name variant but never auto map
+  ---
+  duration_ms: 0.864709
+  type: 'test'
+  ...
+# Subtest: missing/zero/negative/hex/huge mass blocked
+ok 11 - missing/zero/negative/hex/huge mass blocked
+  ---
+  duration_ms: 1.464193
+  type: 'test'
+  ...
+# Subtest: bad temperature ordering and missing rejected
+ok 12 - bad temperature ordering and missing rejected
+  ---
+  duration_ms: 0.256232
+  type: 'test'
+  ...
+# Subtest: order volume zero valid and negative/fraction invalid
+ok 13 - order volume zero valid and negative/fraction invalid
+  ---
+  duration_ms: 0.186498
+  type: 'test'
+  ...
+# Subtest: negative delta retained but aggregate absolute
+ok 14 - negative delta retained but aggregate absolute
+  ---
+  duration_ms: 0.165192
+  type: 'test'
+  ...
+# Subtest: quarantine does not pretend correction; original remains
+ok 15 - quarantine does not pretend correction; original remains
+  ---
+  duration_ms: 0.204635
+  type: 'test'
+  ...
+# Subtest: CSV roundtrip including quoted comma and quote
+ok 16 - CSV roundtrip including quoted comma and quote
+  ---
+  duration_ms: 0.715531
+  type: 'test'
+  ...
+# Subtest: semicolon CSV and BOM
+ok 17 - semicolon CSV and BOM
+  ---
+  duration_ms: 0.729299
+  type: 'test'
+  ...
+# Subtest: malformed CSV rejects duplicate ID and invalid quote
+ok 18 - malformed CSV rejects duplicate ID and invalid quote
+  ---
+  duration_ms: 0.495946
+  type: 'test'
+  ...
+# Subtest: spreadsheet formula injection escaping
+ok 19 - spreadsheet formula injection escaping
+  ---
+  duration_ms: 0.129223
+  type: 'test'
+  ...
+# Subtest: all six references clean after corrections and duplicate quarantine
+ok 20 - all six references clean after corrections and duplicate quarantine
+  ---
+  duration_ms: 0.321784
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 84.220704
