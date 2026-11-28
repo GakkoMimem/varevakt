@@ -1,4 +1,0 @@
-core/data unchanged compared with baseline:
-38dc4e4cedbc3f33ea45d33e21b60545e836767ff08d624430d8613508a00200  docs/core.js
-70058acec79311add465a36e768e422cb8429b73363bb6f3b2492739ffc3d4c2  docs/data.js
-PASS: byte-identical

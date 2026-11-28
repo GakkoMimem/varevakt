@@ -8,7 +8,7 @@ An evidence-driven master data quality gateway for fresh produce.
 
 *Detect discrepancies, trace them to published product specifications and resolve exceptions before ERP import.*
 
-[**Live demo (once Pages is enabled)**](https://gakkomimem.github.io/varevakt/) · [Application source](docs/index.html) · [Download standalone demo](https://raw.githubusercontent.com/GakkoMimem/varevakt/main/Varevakt_Demo.html) · [Public source register](DATA_SOURCES.md)
+[**Launch Varevakt**](https://gakkomimem.github.io/varevakt/) · [Application source](docs/index.html) · [Download standalone demo](https://raw.githubusercontent.com/GakkoMimem/varevakt/main/Varevakt_Demo.html) · [Public source register](DATA_SOURCES.md)
 
 **6 public product references · 20 engine regression tests · Browser-based analysis**
 
@@ -103,7 +103,7 @@ python3 -m http.server 8000 --directory docs
 
 Open http://localhost:8000/.
 
-The intended GitHub Pages address is [gakkomimem.github.io/varevakt/](https://gakkomimem.github.io/varevakt/). Deployment requires Pages to be enabled for the `main` branch, `/docs` folder. Public deployment has not yet been verified.
+The application is published via GitHub Pages from the `main` branch, `/docs` folder: [gakkomimem.github.io/varevakt/](https://gakkomimem.github.io/varevakt/).
 
 ## Verification
 
@@ -112,7 +112,7 @@ node --test tests/core.test.cjs
 python3 scripts/bundle.py
 ```
 
-From the repository root, these commands reproduce the unit checks and standalone build. The included [unit test results](UNIT_RESULTS.txt) record 20 passing regression tests. The [browser checks](BROWSER_RESULTS.txt) cover correction, quarantine, CSV import/export, audit logging and responsive layouts at six viewport sizes. [Theme checks](LIGHT_THEME_RESULTS.txt) document the light-only rendering update.
+The v3.1 release checks recorded **20/20 passing engine tests**, covering GTIN checksums and padded duplicates, product matching, numeric validation, impact calculations, quarantine, CSV parsing and formula-injection escaping. Browser checks of the standalone bundle covered correction, quarantine, CSV import/export, audit logging, keyboard navigation, reduced motion and six viewport widths (320, 390, 720, 768, 1280 and 1440 px), with no page errors observed. Light and dark system preferences produced identical screenshots at desktop and mobile test widths. Full accessibility and production security audits were not performed; browser or extension overrides can still affect appearance. These results concern the release tests, not a fresh end-to-end test of the hosted page.
 
 For browser testing, install Python Playwright, Chromium and Pillow; run `python3 tests/browser.py` and `python3 tests/light_theme.py` from the project directory. The local harness may require adjustment to the Chromium executable path.
 
